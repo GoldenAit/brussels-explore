@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrusselsExplorer – Musea in Brussel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏙️ BrusselsExplorer</h1>
+    <p>Ontdek de musea van Brussel via open data</p>
+  </header>
+
+  <main>
+    <!-- 🔍 Zoek- en filtersectie -->
+    <section id="controls">
+      <input
+        type="text"
+        id="search"
+        placeholder="Zoek een museum..."
+        aria-label="Zoek op naam"
+      />
+
+      <select id="communeFilter">
+        <option value="">Alle gemeenten</option>
+        <option value="Bruxelles">Brussel</option>
+        <option value="Ixelles">Elsene</option>
+        <option value="Etterbeek">Etterbeek</option>
+        <option value="Uccle">Ukkel</option>
+        <option value="Schaerbeek">Schaarbeek</option>
+      </select>
+
+      <button id="showFavs">❤️ Toon favorieten</button>
+      <button id="showAll">🏛️ Toon alle musea</button>
+    </section>
+
+    <!-- 📋 Resultaten -->
+    <section id="results" class="results"></section>
+  </main>
+
+  <footer>
+    <p>Project Dynamic Web – 2025 | Data: <a href="https://opendata.brussels" target="_blank">opendata.brussels</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
